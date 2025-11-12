@@ -1,0 +1,143 @@
+body {
+    font-family: 'Lato', sans-serif;
+    background: linear-gradient(to bottom, #6A1B9A, #00BFA5); /* New gradient */
+    color: white;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Ensure h1 font-weight is explicitly set */
+.hero-content h1 {
+    font-size: 80px;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.1;
+}
+
+header {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 32px; /* Adjusted font size for better resemblance */
+    font-weight: normal; /* Pacifico doesn't need bold */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.auth-buttons button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.auth-buttons .signup {
+    background-color: #8a2be2;
+    color: white;
+    margin-right: 10px;
+}
+
+.auth-buttons .login {
+    background-color: white;
+    color: black;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 80px;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.1; /* Add line-height */
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-buttons button {
+    border: none;
+    padding: 15px 40px; /* Increased horizontal padding */
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 15px 15px; /* Added bottom margin */
+}
+
+.cta-buttons .start-designing {
+    background-color: white;
+    color: black;
+}
+
+.cta-buttons .explore-launches {
+    background-color: rgba(0, 0, 0, 0.5); /* Darker background */
+    color: white;
+    border: none; /* Remove border */
+}
+
+.bottom-decor {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center; /* Center content */
+}
+
+.t-box {
+    background-color: #cce7ff;
+    color: black; /* Black font */
+    width: 60px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: 2px solid #a9d7ff; /* Added border */
+    margin: 0; /* Removed margin-left */
+}
